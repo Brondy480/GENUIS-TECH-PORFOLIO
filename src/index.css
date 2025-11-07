@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes floatUpDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatUpDown 3s ease-in-out infinite;
+}
+
+.animate-float-slow-delay {
+  animation: floatUpDown 3s ease-in-out infinite;
+  animation-delay: 1.5s; /* makes second button alternate smoothly */
+}
